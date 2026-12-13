@@ -1,0 +1,9 @@
+name = "gaming-vibe-map"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+# BlueMap-Webserver auf dem MintServers-Server (Port-Allocation 25991).
+# Cloudflare erlaubt keine reinen IP-Adressen, daher der nip.io-Hostname (zeigt auf 141.94.142.172).
+BLUEMAP_ORIGIN = "http://141.94.142.172.nip.io:25991"
